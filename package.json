@@ -11,7 +11,7 @@
     "@astrojs/rss": "^4.0.19",
     "astro": "^7.4.4",
     "astro-pagefind": "^2.0.1",
-    "mermaid": "^12.2.0"
+    "mermaid": "^13.0.0"
   },
   "engines": {
     "node": ">=24.22.1"
